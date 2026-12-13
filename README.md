@@ -28,6 +28,6 @@ pip install -r requirements.txt
 ## Status
 - [x] Phase 0 – Setup
 - [x] Phase 1 – Cleaning (one long-format table)
-- [ ] Phase 2 – Exploratory analysis
+- [x] Phase 2 – Exploratory analysis
 - [ ] Phase 3 – Forecasting vs baselines
 - [ ] Phase 4 – Inventory simulation
